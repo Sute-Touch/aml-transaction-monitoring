@@ -1,0 +1,7 @@
+*.duckdb
+*.duckdb.wal
+*.csv
+~$*.xlsx
+exports/
+data/
+.office-verify/
